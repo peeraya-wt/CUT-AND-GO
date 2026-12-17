@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>จองสำเร็จ | CUT & GO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">CUT <span>&</span> GO</a>
+
+      <nav class="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html">บริการของเรา</a>
+        <a href="booking.html">จองคิว</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="success-container" id="bookingResult">
+
+    <div class="success-card">
+
+      <div class="success-icon">✓</div>
+
+      <p class="success-subtitle">BOOKING CONFIRMED</p>
+      <h1>จองคิวสำเร็จแล้ว!</h1>
+
+      <p class="success-description">
+        ขอบคุณที่เลือกใช้บริการ CUT & GO
+        แล้วพบกันตามวันและเวลาที่นัดหมายนะครับ
+      </p>
+
+      <div class="success-id">
+        <span>หมายเลขการจอง</span>
+        <strong id="successBookingId">-</strong>
+      </div>
+
+      <div class="success-status" id="successStatus">
+        ยืนยันการจองแล้ว
+      </div>
+
+      <div class="success-details">
+        <h2>รายละเอียดการจอง</h2>
+
+        <div class="success-detail-row">
+          <span>ชื่อผู้จอง</span>
+          <strong id="successCustomerName">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>บริการ</span>
+          <strong id="successService">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>วันที่จอง</span>
+          <strong id="successDate">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>เวลานัดหมาย</span>
+          <strong id="successTime">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>เบอร์โทรศัพท์</span>
+          <strong id="successPhone">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>ระยะเวลา</span>
+          <strong id="successDuration">-</strong>
+        </div>
+
+        <div class="success-detail-row total">
+          <span>ยอดชำระ</span>
+          <strong id="successPrice">-</strong>
+        </div>
+
+        <div class="success-detail-row">
+          <span>หมายเหตุ</span>
+          <strong id="successNote">ไม่มีหมายเหตุเพิ่มเติม</strong>
+        </div>
+      </div>
+
+      <p class="success-reminder">
+        กรุณามาถึงร้านก่อนเวลานัดหมายประมาณ 5-10 นาที
+      </p>
+
+      <div class="success-actions">
+  <button type="button" class="btn-primary" onclick="saveBookingPDF()">
+  <span>📷 บันทึกใบยืนยันเป็นรูปภาพ</span>
+</button>
+
+  <a href="index.html" class="btn-outline">กลับสู่หน้าแรก</a>
+  <a href="services.html" class="btn-outline">เลือกบริการอื่น</a>
+</div>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CUT & GO BARBER SHOP. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ยืนยันการจอง | CUT & GO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                CUT <span>&</span> GO.
+                <small>BARBER SHOP</small>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">หน้าหลัก</a>
+                <a href="services.html">บริการของเรา</a>
+                <a href="booking.html" class="active">จองคิว</a>
+            </nav>
+
+            <a href="booking.html" class="nav-button">
+                แก้ไขการจอง ↗
+            </a>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HEADER -->
+        <section class="confirm-header">
+            <p class="section-label">✦ FINAL STEP</p>
+            <h1>CONFIRM YOUR<br><span>BOOKING.</span></h1>
+            <p>กรอกข้อมูลและตรวจสอบรายละเอียดก่อนยืนยันการจอง</p>
+        </section>
+
+
+        <!-- CONFIRMATION CONTENT -->
+        <section class="confirm-container">
+
+            <div class="confirm-layout">
+
+                <!-- CUSTOMER FORM -->
+                <div class="confirm-form-card">
+
+                    <div class="confirm-step">
+                        <span>03</span>
+                        <div>
+                            <h2>ข้อมูลผู้จอง</h2>
+                            <p>CUSTOMER INFORMATION</p>
+                        </div>
+                    </div>
+
+                    <form id="bookingForm">
+
+                        <div class="form-group">
+                            <label for="customerName">
+                                ชื่อ - นามสกุล <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="customerName"
+                                name="customerName"
+                                placeholder="กรอกชื่อและนามสกุล"
+                                minlength="2"
+                                maxlength="100"
+                                autocomplete="name"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="customerPhone">
+                                เบอร์โทรศัพท์ <span>*</span>
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="customerPhone"
+                                name="customerPhone"
+                                placeholder="08XXXXXXXX"
+                                pattern="0[0-9]{9}"
+                                maxlength="10"
+                                inputmode="numeric"
+                                autocomplete="tel"
+                                required
+                            >
+
+                            <small>กรุณากรอกเบอร์โทรศัพท์ 10 หลัก</small>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="customerNote">
+                                หมายเหตุเพิ่มเติม (ถ้ามี)
+                            </label>
+
+                            <textarea
+                                id="customerNote"
+                                name="customerNote"
+                                rows="3"
+                                maxlength="300"
+                                placeholder="เช่น ต้องการทรงผมแบบเฉพาะ..."
+                            ></textarea>
+                        </div>
+
+
+                        <!-- TERMS -->
+                        <label class="confirm-checkbox">
+                            <input type="checkbox" id="agreeTerms" required>
+                            <span>
+                                ฉันตรวจสอบรายละเอียดการจองเรียบร้อยแล้ว
+                                และยืนยันข้อมูลตามที่ระบุ
+                            </span>
+                        </label>
+
+
+                        <button type="submit" class="confirm-submit-button">
+                            ยืนยันการจอง →
+                        </button>
+
+                        <a href="booking.html" class="confirm-back-link">
+                            ← กลับไปแก้ไขวันและเวลา
+                        </a>
+
+                    </form>
+
+                </div>
+
+
+                <!-- BOOKING SUMMARY -->
+                <aside class="confirm-summary">
+
+                    <p class="summary-label">BOOKING DETAILS</p>
+
+                    <h2>Your<br>Appointment.</h2>
+
+                    <div class="confirm-summary-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700"
+                            alt="ร้านตัดผม CUT & GO"
+                        >
+                    </div>
+
+                    <div class="confirm-detail-list">
+
+                        <div>
+                            <span>บริการ</span>
+                            <strong id="summaryService">-</strong>
+                        </div>
+
+                        <div>
+                            <span>วันที่</span>
+                            <strong id="summaryDate">-</strong>
+                        </div>
+
+                        <div>
+                            <span>เวลา</span>
+                            <strong id="summaryTime">-</strong>
+                        </div>
+
+                        <div>
+                            <span>ระยะเวลา</span>
+                            <strong id="summaryDuration">-</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="confirm-total">
+                        <span>ยอดรวมทั้งหมด</span>
+                        <strong id="summaryPrice">-</strong>
+                    </div>
+
+                    <div class="confirm-payment-note">
+                        <span>✦</span>
+                        <p>
+                            ชำระค่าบริการที่ร้านในวันที่เข้ารับบริการ
+                        </p>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    CUT <span>&</span> GO.
+                    <small>BARBER SHOP</small>
+                </a>
+
+                <p>
+                    Your Style, Your Time.<br>
+                    ให้ทุกวันเป็นวันที่คุณดูดีที่สุด
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>QUICK LINKS</h3>
+                <a href="index.html">หน้าหลัก</a>
+                <a href="services.html">บริการของเรา</a>
+                <a href="booking.html">จองคิว</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>CONTACT</h3>
+                <p>โทร: 080-000-0000</p>
+                <p>เปิดบริการวันจันทร์ - วันเสาร์</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 CUT & GO. All Rights Reserved.</p>
+            <p>BARBER SHOP BOOKING SYSTEM</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
